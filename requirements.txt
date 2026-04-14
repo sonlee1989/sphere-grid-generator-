@@ -1,0 +1,5 @@
+numpy>=1.21.0
+matplotlib>=3.5.0
+pyvista>=0.40.0
+ezdxf>=1.0.0
+reportlab>=3.6.0
